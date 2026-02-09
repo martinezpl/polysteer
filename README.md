@@ -59,7 +59,7 @@ git clone --recurse-submodules git@github.com:martinezpl/polysteer.git
 
 See .env.example for required CLOB credentials
 
-Launch the GUI:
+## GUI
 
 ```bash
 cargo run --bin polysteer-gui
@@ -72,11 +72,8 @@ The GUI lets you:
 3. **Monitor** -- watch live order book, positions, P&L, and bot logs
 4. **Stop** -- graceful shutdown flushes logs and writes a session summary
 
-Set the log level with `RUST_LOG`:
-
-```bash
-RUST_LOG=info,volatile=debug cargo run --bin polysteer-gui
-```
+<img width="1390" height="903" alt="image" src="https://github.com/user-attachments/assets/0fc5d204-1665-4d19-9793-4bdcd3bcec95" />
+<img width="1390" height="903" alt="image" src="https://github.com/user-attachments/assets/5c4d98ce-479f-4cd4-841a-fdc872f9eee4" />
 
 ## Adding a New Strategy
 
