@@ -1,0 +1,3 @@
+[submodule "polymarket-rs-client"]
+	path = polymarket-rs-client
+	url = git@github.com:martinezpl/polymarket-rs-client.git

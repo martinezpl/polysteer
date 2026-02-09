@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../.venv/lib/python3.11/site-packages/py_clob_client"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,5 @@
+/target
+/events
+.DS_Store
+.env
+appdata
